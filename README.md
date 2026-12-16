@@ -65,6 +65,7 @@ Screenshots of the application dashboard, profiling results, and generated PDF r
 
 ### 09. Individual File Profile
 ![File Profile](09_pdf_report_file_profile.png)
+[View Full Professional PDF Report](Smart_Data_Quality_Report_20261216_0054.pdf)
 
 
 ## Project Objective
