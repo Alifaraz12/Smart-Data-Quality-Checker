@@ -34,6 +34,39 @@ The application automates repetitive data profiling tasks and generates professi
 
 Screenshots of the application dashboard, profiling results, and generated PDF reports will be added here.
 
+
+## Application Screenshots
+
+### 01. Welcome Screen
+![Welcome Screen](01_welcome_screen.png)
+
+### 02. File Selection
+![File Selection](02_select_files_dialog.png)
+
+### 03. Main Dashboard
+![Main Dashboard](03_dashboard.png)
+
+### 04. Data Quality Overview
+![Quality Overview](04_quality_overview.png)
+
+### 05. Data Quality Findings
+![Quality Findings](05_data_quality_findings.png)
+
+### 06. File Comparison
+![File Comparison](06_file_comparison.png)
+
+## PDF Report Preview
+
+### 07. Report Cover
+![PDF Cover](07_pdf_report_cover.png)
+
+### 08. Report Summary
+![PDF Summary](08_pdf_report_summary.png)
+
+### 09. Individual File Profile
+![File Profile](09_pdf_report_file_profile.png)
+
+
 ## Project Objective
 
 The objective of this project is to assist Data Analysts by automating repetitive data quality checks.
